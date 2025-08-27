@@ -17,8 +17,7 @@ function App() {
   const [socketId, setSocketId] = useState("");
   const [roomName, setRoomName] = useState("");
 
-  const [h, setH] = useState("");
-  let ho = "hjghj";
+
 
   const handleSubmit = (e) => {
     e.preventDefault();
